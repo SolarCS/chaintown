@@ -1,4 +1,7 @@
-require 'active_support/all'
+require 'active_support/concern'
+require 'active_support/core_ext/class/attribute'
+require 'active_support/core_ext/module/delegation'
+require 'active_support/core_ext/object/blank'
 require 'chaintown/version'
 require 'chaintown/callbacks'
 require 'chaintown/steps'
